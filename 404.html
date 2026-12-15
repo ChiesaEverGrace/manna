@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manna per Oggi · evergrace.it/manna</title>
+<!-- Manna per Oggi moved to https://evergrace.it/manna/ (Oct 2026).
+     This page forwards old links, including the old #manna-YYYY-MM-DD and #libretto
+     addresses, to the matching page there. Keep logo.png and og-image.png in this repo:
+     https://manna.evergrace.it/logo.png is a hosted copy of the official logo. -->
+<link rel="canonical" href="https://evergrace.it/manna/">
+<meta name="robots" content="noindex, follow">
+<script>
+(function () {
+  var id = location.hash.replace(/^#/, "");
+  var ok = /^manna-\d{4}-\d{2}-\d{2}$/.test(id) || id === "libretto";
+  location.replace("https://evergrace.it/manna/" + (ok ? id + "/" : ""));
+})();
+</script>
+<meta http-equiv="refresh" content="2; url=https://evergrace.it/manna/">
+</head>
+<body>
+<p>Manna per Oggi si è spostato su <a href="https://evergrace.it/manna/">evergrace.it/manna</a>.<br>
+Manna For Today has moved to <a href="https://evergrace.it/manna/">evergrace.it/manna</a>.</p>
+</body>
+</html>
